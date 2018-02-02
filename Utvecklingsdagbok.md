@@ -1,6 +1,20 @@
+# 2018 - 02 - 02
+
+## Vad har jag gjort idag? 
+
+* Arbetat på hemsidan och tänkt över layout för att kunna designa efter bästa förmåga
+
+## Vad har jag lärt mig idag?
+
+* Kunna implementera javascript i hemsidor för att kunna göra funktioner till hemsidan
+
+## Vad ska jag göra nästa gång?
+
+* Fortsätta skriva CSS för att kunna utveckla det grafiska på hemsidan men också börja med Javascript för olika listor mm.
+
 # 2018 - 01 - 26
 
-## Vad har jag gjort mig idag
+## Vad har jag gjort idag?
 
 * skapat element för header och body samt fixa layouten för huvudsidan
 
