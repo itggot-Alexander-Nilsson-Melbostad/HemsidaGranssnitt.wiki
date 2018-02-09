@@ -1,3 +1,20 @@
+# 2018 - 02 - 09
+
+## Vad har jag gjort idag? 
+
+* gjort om hela sidan och skapat en ny layout som passar bättre
+* gjort grunderna till min nya layout och kunnat använda min gränssnittsdesingsmall för att ändra på saker jag inte tyckte blev bra på mockupen
+
+## Vad har jag lärt mig idag?¨
+
+* Fördjupat kunskaper inom hur CSS fungerar och specifikt för problemlösning när saker inte vill fungera som man vill att det ska göra
+* Ta det lugnt och tänka på vad man ska göra istället för att vara förbannad för att det inte funkar
+
+## Vad ska jag göra nästa gång?
+
+* Fortsätta utveckla sidan och börja kolla på hur funktionaliteten blir bäst med tex attributes, javascript mm.
+
+
 # 2018 - 02 - 02
 
 ## Vad har jag gjort idag? 
