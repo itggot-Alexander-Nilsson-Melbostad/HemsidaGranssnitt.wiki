@@ -1,3 +1,17 @@
+# 2018 - 03 - 16
+
+## ## Vad har jag gjort idag? 
+
+* Idag har jag implementerat scss och erb i min egna hemsida (projekt 1) och byggt vidare på denna med liknande layout på de olika undersidorna med hjälp av detta nya verktyg
+
+## Vad har jag lärt mig idag?
+
+* Idag har jag lärt mig hur scss och erb går att implementera men också hur den faktiskt fungerar som tillägg till VS code. Funktionen bakom det underlättar att veta när den senare ska användas på riktigt.
+
+## Vad ska jag göra nästa gång?
+
+* Till nästa gång ska jag få allting att fungera (då jag inte lyckades att få stasis att kunna appliceras på min hemsida) Det berodde mest på att min css tydligen inte var korrekt skriven på vissa ställen.
+
 # 2018 - 02 - 09
 
 ## Vad har jag gjort idag? 
