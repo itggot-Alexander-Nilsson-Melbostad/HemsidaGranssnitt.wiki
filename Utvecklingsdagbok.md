@@ -1,6 +1,6 @@
 # 2018 - 03 - 16
 
-## ## Vad har jag gjort idag? 
+## Vad har jag gjort idag? 
 
 * Idag har jag implementerat scss och erb i min egna hemsida (projekt 1) och byggt vidare på denna med liknande layout på de olika undersidorna med hjälp av detta nya verktyg
 
